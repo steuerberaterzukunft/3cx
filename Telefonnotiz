@@ -1,0 +1,4 @@
+cd /home/ubuntu/3cx-email-generator
+git remote add origin https://github.com/steuerberaterzukunft/3cx-email-generator.git
+git branch -M main
+git push -u origin main
